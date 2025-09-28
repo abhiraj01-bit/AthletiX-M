@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Ring -->
+    <path
+        android:fillType="evenOdd"
+        android:fillColor="#18C8A5"
+        android:pathData="M54,6A48,48 0 1,1 53.99,6z M54,14A40,40 0 1,0 54,14z" />
+
+    <!-- Diagonal stroke (/) -->
+    <path
+        android:fillColor="#18C8A5"
+        android:pathData="M36,78 L48,30 L56,30 L44,78 Z" />
+
+    <!-- A shape -->
+    <path
+        android:fillColor="#18C8A5"
+        android:pathData="M62,78 L74,30 L86,78 Z" />
+    <path
+        android:fillColor="#061A1E"
+        android:pathData="M67,60 L81,60 L78,78 L70,78 Z" />
+</vector>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AthletiX</string>
+    <string name="nav_dashboard">ড্যাশবোর্ড</string>
+    <string name="nav_tests">টেস্ট</string>
+    <string name="nav_emg">ইএমজি</string>
+    <string name="nav_leaderboard">লিডারবোর্ড</string>
+    <string name="nav_profile">প্রোফাইল</string>
+
+    <string name="title_dashboard">পারফরম্যান্স ওভারভিউ</string>
+    <string name="title_tests">অ্য���থলেটিক টেস্ট</string>
+    <string name="title_emg">রিয়েল-টাইম ইএমজি মনিটরিং</string>
+    <string name="title_leaderboard">লিডারবোর্ড</string>
+    <string name="title_profile">প্রোফাইল ও সেটিংস</string>
+    <string name="title_auth">সাইন ইন</string>
+    <string name="title_analysis">ভিডিও বিশ্লেষণ</string>
+
+    <string name="metric_form_score">ফর্ম স্কোর</string>
+    <string name="metric_sessions">সেশন</string>
+    <string name="title_quick_actions">দ্রুত কাজ</string>
+    <string name="action_start_test">নতুন টেস্ট শুরু করুন</string>
+    <string name="action_open_emg">ইএমজি খুলুন</string>
+    <string name="action_view_leaderboard">লিডারবোর্ড দেখুন</string>
+    <string name="action_view_history">ইতিহাস দেখুন</string>
+
+    <string name="test_vertical_jump">ভার্টিক্যাল জাম্প</string>
+    <string name="test_situps">সিট-আপস</string>
+    <string name="test_pushups">পুশ-আপস</string>
+    <string name="test_pullups">পুল-আ��স</string>
+    <string name="test_shuttle">শাটল রান</string>
+    <string name="test_endurance">এনডিউরেন্স রান</string>
+    <string name="test_flexibility">ফ্লেক্সিবিলিটি টেস্ট</string>
+    <string name="test_agility_ladder">অ্যাজিলিটি ল্যাডার</string>
+    <string name="test_height_weight">উচ্চতা / ওজন</string>
+    <string name="action_upload_video">টেস্ট ভিডিও আপলোড করুন</string>
+    <string name="action_record_video">নতুন ভিডিও রেকর্ড করুন</string>
+    <string name="label_selected_video">নির্বাচিত: %1$s</string>
+    <string name="metric_reps">পুনরাবৃত্তি</string>
+    <string name="section_metrics">মূল মেট্রিক</string>
+    <string name="section_qualitative">প্রযুক্তিগত প্রতিক্রিয়া</string>
+    <string name="copy_form_feedback">মেরুদণ্ড নিরপেক্ষ রাখুন, কোর সক্রিয় করুন; নামার সময় হাঁটু ভিতরে নামতে দেবেন না।</string>
+    <string name="section_recommendations">স্মার্ট সুপারিশ</string>
+    <string name="rec_training_focus">ট্রেনিং ফোকাস</string>
+    <string name="rec_training_body">পশ্চাৎ চেইন শক্তি (RDL, হিপ থ্রাস্ট), টেম্পো পুশ-আপ, এবং মোবিলিটি ড্রিল।</string>
+    <string name="rec_nutrition_focus">পুষ্টি</string>
+    <string name="rec_nutrition_body">প্রতিদিন 1.6–2.2g/kg প্রোটিন। 3–5g/দিন ক্রিয়েটিন এবং ওমেগা-৩ যোগ করুন।</string>
+    <string name="rec_safety_focus">ইনজুরি প্রতিরোধ</string>
+    <string name="rec_safety_body">ডাইনামিক ওয়ার্ম-আপ করুন; শেষ করুন ইসেন্ট্রিক কাজ ও কুল-ডাউন স্ট্রেচিং দিয়ে।</string>
+    <string name="section_processing">প্রসেসিং</string>
+    <string name="perm_camera_mic">ক্যামেরা ও মাইকের অনুমতি দিন</string>
+    <string name="label_selected_test">টেস্ট: %1$s</string>
+
+    <string name="action_start">শুরু</string>
+    <string name="action_stop">বন্ধ</string>
+
+    <string name="level_district">জেলা</string>
+    <string name="level_state">রাজ্য</string>
+    <string name="level_national">জাতীয়</string>
+
+    <string name="section_account">অ্যাকাউন্ট</string>
+    <string name="section_preferences">পছন্দসমূহ</string>
+    <string name="item_name">নাম</string>
+    <string name="item_email">ইমেইল</string>
+    <string name="item_language">ভাষা</string>
+    <string name="language_system_default">সিস্টেম ভাষা অনুসরণ করে</string>
+
+    <!-- Onboarding -->
+    <string name="onb_title_ai">এআই-চালিত ভিডিও বিশ্লেষণ</string>
+    <string name="onb_body_ai">ফ্রেম-টু-ফ্রেম ইনসাইটস, ফর্ম স্কোরিং ও স্মার্ট সুপারিশ।</string>
+    <string name="onb_title_emg">রিয়েল-টাইম ইএমজি মনিটরিং</string>
+    <string name="onb_body_emg">ওয়ার্কআউটের সময় মাংসপেশীর সক্রিয়তা ও ক্লান্তি ট্রেন্ড দেখুন।</string>
+    <string name="onb_title_leaderboards">প্রতিযোগিতা করুন, এগিয়ে যান</string>
+    <string name="onb_body_leaderboards">জেলা, রাজ্য ও জাতীয় র‍্যাঙ্কিং ব্যাজসহ।</string>
+    <string name="onb_skip">স্কিপ</string>
+    <string name="onb_next">পরবর্তী</string>
+    <string name="onb_get_started">শুরু করুন</string>
+    <string name="action_sign_in">সাইন ইন</string>
+    <string name="action_open_auth_desc">প্রমাণীকরণ স্ক্রিন খুলুন</string>
+</resources>

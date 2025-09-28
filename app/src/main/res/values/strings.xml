@@ -1,0 +1,91 @@
+<resources>
+    <string name="app_name">AthletiX</string>
+
+    <!-- Navigation labels -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_tests">Tests</string>
+    <string name="nav_emg">EMG</string>
+    <string name="nav_leaderboard">Leaderboard</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Titles -->
+    <string name="title_dashboard">Performance Overview</string>
+    <string name="title_tests">Athletic Tests</string>
+    <string name="title_emg">Real-time EMG Monitoring</string>
+    <string name="title_leaderboard">Leaderboards</string>
+    <string name="title_profile">Profile &amp; Settings</string>
+    <string name="title_auth">Sign In</string>
+    <string name="title_analysis">Video Analysis</string>
+
+    <!-- Dashboard -->
+    <string name="metric_form_score">Form Score</string>
+    <string name="metric_sessions">Sessions</string>
+    <string name="title_quick_actions">Quick Actions</string>
+    <string name="action_start_test">Start New Test</string>
+    <string name="action_open_emg">Open EMG</string>
+    <string name="action_view_leaderboard">View Leaderboard</string>
+    <string name="action_view_history">View History</string>
+    <string name="metric_reps">Repetitions</string>
+    <string name="section_metrics">Key Metrics</string>
+    <string name="section_qualitative">Technique Feedback</string>
+    <string name="copy_form_feedback">Keep your spine neutral, engage core; reduce valgus knee collapse on descent.</string>
+    <string name="section_recommendations">Smart Recommendations</string>
+    <string name="rec_training_focus">Training Focus</string>
+    <string name="rec_training_body">Prioritize posterior chain strength (RDLs, hip thrusts), tempo push-ups, and mobility drills.</string>
+    <string name="rec_nutrition_focus">Nutrition</string>
+    <string name="rec_nutrition_body">Increase daily protein to 1.6–2.2g/kg. Add creatine monohydrate 3–5g/day and omega-3s.</string>
+    <string name="rec_safety_focus">Injury Prevention</string>
+    <string name="rec_safety_body">Warm up with dynamic movements; finish with eccentric work and proper cooldown stretching.</string>
+    <string name="section_processing">Processing</string>
+    <string name="perm_camera_mic">Grant camera and microphone</string>
+    <string name="label_selected_test">Test: %1$s</string>
+
+    <!-- Tests -->
+    <string name="test_vertical_jump">Vertical Jump</string>
+    <string name="test_situps">Sit-ups</string>
+    <string name="test_pushups">Push-ups</string>
+    <string name="test_pullups">Pull-ups</string>
+    <string name="test_shuttle">Shuttle Run</string>
+    <string name="test_endurance">Endurance Run</string>
+    <string name="test_flexibility">Flexibility Test</string>
+    <string name="test_agility_ladder">Agility Ladder</string>
+    <string name="test_height_weight">Height / Weight</string>
+    <string name="action_upload_video">Upload Test Video</string>
+    <string name="action_record_video">Record New Video</string>
+    <string name="auth_email">Email</string>
+    <string name="auth_password">Password</string>
+    <string name="auth_sign_in">Sign In</string>
+    <string name="auth_sign_up">Create Account</string>
+    <string name="auth_google">Continue with Google</string>
+    <string name="label_selected_video">Selected: %1$s</string>
+
+    <!-- EMG -->
+    <string name="action_start">Start</string>
+    <string name="action_stop">Stop</string>
+
+    <!-- Leaderboard -->
+    <string name="level_district">District</string>
+    <string name="level_state">State</string>
+    <string name="level_national">National</string>
+
+    <!-- Profile -->
+    <string name="section_account">Account</string>
+    <string name="section_preferences">Preferences</string>
+    <string name="item_name">Name</string>
+    <string name="item_email">Email</string>
+    <string name="item_language">Language</string>
+    <string name="language_system_default">Follows system language</string>
+
+    <!-- Onboarding -->
+    <string name="onb_title_ai">AI-Powered Video Analysis</string>
+    <string name="onb_body_ai">Get frame-by-frame insights, form scoring, and smart recommendations.</string>
+    <string name="onb_title_emg">Real-time EMG Monitoring</string>
+    <string name="onb_body_emg">Visualize muscle activation and fatigue trends live during workouts.</string>
+    <string name="onb_title_leaderboards">Compete and Climb</string>
+    <string name="onb_body_leaderboards">District, state, and national rankings with achievement badges.</string>
+    <string name="onb_skip">Skip</string>
+    <string name="onb_next">Next</string>
+    <string name="onb_get_started">Get Started</string>
+    <string name="action_sign_in">Sign in</string>
+    <string name="action_open_auth_desc">Open authentication screen</string>
+</resources>
